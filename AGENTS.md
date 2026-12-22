@@ -2,10 +2,8 @@
 
 This file governs **ChatGPT / Codex**, **GitHub Copilot**, **Antigravity**, and any other AI agent working inside `multiagent-project-tracker/`.
 
-> **Path customization note:** If you have a global `AGENTS.md` or Obsidian task vault outside this repo, read that first (for example `<MASTER_INSTRUCTIONS_PATH>/AGENTS.md`).
-
 ## Mandatory Startup Sequence
-1. Read your global `<MASTER_INSTRUCTIONS_PATH>/AGENTS.md` (if present) for owner-specific rules, No-Delete policy, credit protection, and Obsidian reconciliation.
+1. Check if `OWNER_LOCAL.md` (git-ignored) or an external global `AGENTS.md` is configured for this machine; if so, read it first for owner-specific rules, paths, and Obsidian vaults.
 2. Read `SKILL.md` in this folder for the exact project structure, checkpointing, and handoff rules.
 3. Open the target `proj-<name>-<year>/` folder in this Obsidian workspace and read `START_HERE.md`, `HANDOFF.md`, and your assigned `<short><year>-<role>/` files before making any edits.
 

@@ -48,10 +48,7 @@ multiagent-project-tracker/
     ├── START_HERE.md
     ├── HANDOFF.md
     ├── JOURNAL.md
-    ├── <short><year>-editor/
-    │   ├── START_HERE.md
-    │   └── WORKLOG.md
-    └── <short><year>-tester/
+    └── <short><year>-<role>/      # Name roles/workstreams however your project needs
         ├── START_HERE.md
         └── WORKLOG.md
 ```
@@ -66,7 +63,7 @@ multiagent-project-tracker/
    ```bash
    ln -s /path/to/multiagent-project-tracker ~/.agents/skills/multiagent-project-tracker
    ```
-4. **Customize owner paths (optional):** If you have a global `AGENTS.md`, decision grid, or central Obsidian task vault, set those paths in your local `AGENTS.md` or inside each project's `START_HERE.md`.
-5. **Start a project:** Copy `_templates/proj-template/` to `proj-<name>-<year>/` (for example `proj-briefprompt-2026`), rename `role-template/` to `<short><year>-editor/` and `<short><year>-tester/`, and fill in `START_HERE.md`.
+4. **Customize owner rules (optional):** If you keep your own global `AGENTS.md` or central Obsidian vault outside this folder, point to it in a local git-ignored `OWNER_LOCAL.md` or inside each project's `START_HERE.md`.
+5. **Start a project:** Copy `_templates/proj-template/` to `proj-<name>-<year>/` (for example `proj-myapp-2026`), duplicate `role-template/` into as many `<short><year>-<role>/` folders as your project needs (named for whatever roles or workstreams fit), and fill in `START_HERE.md`.
 
-> **Privacy note:** `proj-*/` and `Recycle_Bin/` are listed in `.gitignore` so your private project notes and archives are not accidentally pushed if you fork or clone this as a public skill repo.
+> **Privacy note:** `proj-*/`, `OWNER_LOCAL.md`, and `Recycle_Bin/` are listed in `.gitignore` so your private project notes, local paths, and archives are not accidentally pushed if you fork or clone this as a public skill repo.
