@@ -1,3 +1,5 @@
 .DS_Store
 Recycle_Bin/
+proj-*/
+OWNER_LOCAL.md
 *.tmp

@@ -1,28 +1,30 @@
 ---
 name: multiagent-project-tracker
-description: Cross-tool project tracking and zero-guesswork handoff system for Antigravity, GitHub Copilot, and ChatGPT/Codex. Use when starting, resuming, checkpointing, or handing off any project under Hann_Kit/multiagent-project-tracker (proj-<name>-<year>). Enforces paper-only truth, no assumptions, live checkpointing before usage runs out, and Obsidian-compatible Markdown records.
+description: Cross-tool, Obsidian-required project tracking and zero-guesswork handoff system for Antigravity, GitHub Copilot, and ChatGPT/Codex. Use when starting, resuming, checkpointing, or handing off any project (proj-<name>-<year>). Enforces paper-only truth, no assumptions, live checkpointing before usage runs out, and Obsidian-compatible Markdown records.
 ---
 
 # Multi-Agent Project Tracker
 
-Use this skill whenever working on a project tracked under `/Users/hannahmadgyesy/Documents/Master Instructions/Hann_Kit/multiagent-project-tracker/` (or its standalone Obsidian vault once promoted).
+Use this skill whenever working on a project tracked under `multiagent-project-tracker/` (or its standalone Obsidian vault once a project starts).
+
+> **Path customization note:** Replace `<MASTER_INSTRUCTIONS_PATH>` and `<CENTRAL_OBSIDIAN_VAULT>` below with your own local paths if you maintain global owner rules (or check your workspace's root `AGENTS.md`).
 
 ## Core Non-Negotiable Rules
 
 1. **Never make things up.** Only state file paths, symbol names, behaviors, and verification results you directly observed.
-2. **Assume nothing.** Never guess what a previous agent meant or fill in missing requirements from memory. If required information is missing, ambiguous, or contradictory, **stop and ask Hannah**.
+2. **Assume nothing.** Never guess what a previous agent meant or fill in missing requirements from memory. If required information is missing, ambiguous, or contradictory, **stop and ask the owner**.
 3. **Follow what is on the paper.** Your authority order is:
-   - Hannah's latest explicit instruction in the current chat
-   - `/Users/hannahmadgyesy/Documents/Master Instructions/AGENTS.md` & `Hann_Kit/DECISION-GRID.md`
+   - The owner's latest explicit instruction in the current chat
+   - Global `<MASTER_INSTRUCTIONS_PATH>/AGENTS.md` (if present) & project governance files
    - The project's `START_HERE.md` and `HANDOFF.md`
    - Your assigned role folder's `START_HERE.md` and `WORKLOG.md`
    - Verified current source files on disk
 4. **No-delete rule:** Never permanently delete or silently overwrite existing files. Move the complete original into the owning `Recycle_Bin/` with a timestamp first, write the full replacement, and verify both.
-5. **Respect tool & approval gates:** No visual/taste decisions, account/privacy changes, paid actions, surprise Codex usage, or public launches without Hannah's explicit approval.
+5. **Respect tool & approval gates:** No visual/taste decisions, account/privacy changes, paid actions, surprise Codex usage, or public launches without the owner's explicit approval.
 
 ## Required Folder & Naming Convention
 
-- **Tracker root:** `Hann_Kit/multiagent-project-tracker/`
+- **Tracker root:** `multiagent-project-tracker/` (opened in **Obsidian**)
 - **Project folder:** `proj-<name>-<year>` (example: `proj-briefprompt-2026`, `proj-testtest-2027`)
   - `START_HERE.md` — Project goal, boundaries, approved decisions, first finish line
   - `HANDOFF.md` — Single living "pick up right here" baton
@@ -39,7 +41,7 @@ Create new project and role folders by copying `_templates/proj-template/` (neve
 1. Read `proj-<name>-<year>/START_HERE.md` and `proj-<name>-<year>/HANDOFF.md`.
 2. Read your role's `<short><year>-<role>/START_HERE.md` and `WORKLOG.md`.
 3. Verify the actual files on disk match what `HANDOFF.md` says. Do not treat the handoff as proof that nothing changed.
-4. If anything critical is missing or unclear, **stop and ask Hannah** before editing.
+4. If anything critical is missing or unclear, **stop and ask the owner** before editing.
 
 ### 2. During the Session (Checkpoint As You Go)
 - Update `<short><year>-<role>/WORKLOG.md` and `HANDOFF.md` after every meaningful milestone **and** whenever usage or context is getting low.
@@ -51,6 +53,6 @@ Before ending your turn or handing off to Antigravity, GitHub Copilot, or ChatGP
    - **Pick Up Right Here:** Exact next step, file path, and assigned role
    - **What Changed:** Exact modified/created paths (and `Recycle_Bin/` archive paths)
    - **Verification Status:** Exact commands run + pass/fail, plus what was **not** tested yet
-   - **Blockers / Questions for Hannah:** Anything needing her decision
+   - **Blockers / Questions for Owner:** Anything needing their decision
 2. Append a timestamped entry to `JOURNAL.md` (tool/agent used, role, summary, verification, next step).
-3. Reconcile task status with Obsidian (`Hann_Kit/T, M, G, T/`) and `Agent_Live_Journal.txt` per `Master Instructions/AGENTS.md`.
+3. Reconcile task status with your Obsidian vault (`<CENTRAL_OBSIDIAN_VAULT>`, if configured) and any active session journal.
